@@ -1,5 +1,7 @@
 # 👋 Olá, eu sou Fabricio Jaworski
 
+<img align='center' src="https://raw.githubusercontent.com/fabriciojaworskiferreira/fabriciojaworskiferreira/refs/heads/main/octocat-1796741633451.png" width="215">
+
 ## 🤓 Sobre mim
 - 🎓 Estudante de Desenvolvimento de Sistemas  
 - 💻 sei programar java.script basico
