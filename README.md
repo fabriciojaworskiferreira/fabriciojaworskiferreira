@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Olá, eu sou Fabricio Jaworski
 
-<!--
-**fabriciojaworskiferreira/fabriciojaworskiferreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🤓 Sobre mim
+- 🎓 Estudante de Desenvolvimento de Sistemas  
+- 💻 sei programar java.script basico
+- 🌱 estou aprendendo a usar html  
+- 🎯 Objetivo: atuar como menor aprendiz em alguma area da computação ou passar na utfpr 
 
-Here are some ideas to get you started:
+## 🛠️ Tecnologias
+- Linguagens: Java, html, JavaScript  
+- Banco de Dados: MySQL, PostgreSQL  
+- Ferramentas: Git, VS Code, snackexpo
+-   
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 trabalhos feito na escola
+https://github.com/fabriciojaworskiferreira/trabalho
+
+## 📫 Contato
+- Email: fabriciojaworski@gmail.com 
+- GitHub: https://github.com/fabriciojaworskiferreira
+
+
